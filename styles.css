@@ -390,16 +390,29 @@ footer p {
 .footer-links {
   display: flex;
   justify-content: flex-end;
+  align-items: center;
   gap: 25px;
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  min-height: 40px;
+  font-size: 28px;
+  line-height: 1;
   font-weight: 600;
   text-decoration: none;
 }
 
 .footer-links a:hover {
   color: var(--red);
+}
+
+.footer-icon {
+  width: 1em;
+  height: 1em;
 }
 
 .contact-main {
@@ -469,8 +482,13 @@ footer p {
   letter-spacing: -.04em;
 }
 
-.arrow {
+.contact-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
   font-size: 28px;
+  line-height: 1;
+  text-align: center;
 }
 
 .contact-note {
@@ -937,7 +955,7 @@ footer p {
     font-size: 21px;
   }
 
-  .arrow {
+  .contact-icon {
     font-size: 22px;
   }
 
